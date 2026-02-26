@@ -1,0 +1,94 @@
+@import "tailwindcss";
+
+/* Global responsive overrides */
+* {
+    -webkit-tap-highlight-color: transparent;
+}
+
+html {
+    scroll-behavior: smooth;
+    -webkit-text-size-adjust: 100%;
+}
+
+body {
+    margin: 0;
+    overflow-x: hidden;
+    font-family: 'Inter', 'Segoe UI', system-ui, -apple-system, sans-serif;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+}
+
+::-webkit-scrollbar-track {
+    background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+    background: rgba(255, 255, 255, 0.15);
+    border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: rgba(255, 255, 255, 0.25);
+}
+
+/* Table responsiveness */
+@media (max-width: 640px) {
+    table {
+        font-size: 0.75rem;
+    }
+
+    th,
+    td {
+        padding: 0.4rem 0.5rem !important;
+    }
+}
+
+/* Mobile form inputs */
+@media (max-width: 640px) {
+
+    input,
+    select,
+    textarea {
+        font-size: 16px !important;
+        /* prevents iOS zoom on focus */
+    }
+}
+
+/* Smooth transitions */
+button,
+a,
+input,
+select,
+textarea {
+    transition: all 0.2s ease;
+}
+
+/* Loading spinner animation */
+@keyframes spin {
+    from {
+        transform: rotate(0deg);
+    }
+
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+.animate-spin {
+    animation: spin 1s linear infinite;
+}
+
+/* Footer - hide on dashboard pages */
+footer {
+    background: transparent !important;
+}
+
+/* Fix select option colors on dark backgrounds */
+select option {
+    background: #1e293b;
+    color: white;
+}
